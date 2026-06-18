@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Your cyberpunk theme overrides go right here */
+@theme {
+  --color-cyber-green: #00ff41;
+  --color-cyber-black: #050505;
+}
+
+body {
+  background-color: var(--color-cyber-black);
+  color: var(--color-cyber-green);
+  font-family: 'Courier New', Courier, monospace;
+}
